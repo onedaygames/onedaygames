@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CJ Connoy | Project &amp; Program Management</title>
-  <meta name="description" content="CJ Connoy leads projects from planning through delivery, coordinating teams, vendors, and schedules. Available for contract and full-time work in Los Angeles or remote.">
+  <meta name="description" content="CJ Connoy helps teams deliver complex projects, from owning the plan to pitching in wherever the work needs support. Available in Los Angeles or remote.">
   <meta name="theme-color" content="#ffffff">
   <link rel="canonical" href="https://playonedaygames.com/resume/">
   <link rel="icon" href="/assets/odg/odg-sunrise-32.png" type="image/png" sizes="32x32">
@@ -12,6 +12,8 @@
   <meta property="og:title" content="CJ Connoy | Project &amp; Program Management">
   <meta property="og:description" content="Available for contract and full-time project management work across industries. Los Angeles or remote.">
   <meta property="og:url" content="https://playonedaygames.com/resume/">
+  <meta property="og:image" content="https://playonedaygames.com/studio/assets/cj-headshot.jpg">
+  <meta property="og:image:alt" content="CJ Connoy">
   <meta name="twitter:card" content="summary">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,7 +36,24 @@
     h1, h2, h3 { line-height: 1.15; }
     .wrap { width: min(68rem, calc(100% - 3rem)); margin-inline: auto; }
     .hero { background: #fff; border-bottom: 1px solid var(--rule); }
-    .intro { padding-block: clamp(2rem, 5vw, 4rem); }
+    .intro {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) clamp(9rem, 19vw, 12rem);
+      grid-template-areas: "identity portrait" "details portrait";
+      column-gap: clamp(1.5rem, 5vw, 4rem);
+      padding-block: clamp(2rem, 5vw, 4rem);
+    }
+    .identity { grid-area: identity; }
+    .details { grid-area: details; }
+    .portrait {
+      grid-area: portrait;
+      align-self: center;
+      display: block;
+      width: 100%;
+      height: auto;
+      border: 1px solid var(--rule);
+      border-radius: .4rem;
+    }
     h1 { font-size: clamp(2.5rem, 6vw, 4.75rem); letter-spacing: -.055em; }
     .role { margin-top: .35rem; color: var(--accent); font-size: clamp(1.15rem, 3vw, 1.65rem); font-weight: 600; line-height: 1.3; }
     .summary { margin-top: 1.1rem; max-width: 62ch; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.125rem); }
@@ -62,6 +81,12 @@
     .footer { border-top: 1px solid var(--rule); color: var(--muted); padding-block: 1.1rem 1.5rem; font-size: .875rem; }
     @media (max-width: 690px) {
       .wrap { width: calc(100% - 2rem); }
+      .intro {
+        grid-template-columns: minmax(0, 1fr) clamp(4.5rem, 24vw, 6rem);
+        grid-template-areas: "identity portrait" "details details";
+        column-gap: .85rem;
+        align-items: center;
+      }
       .body-grid { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 2rem; }
       .dates { white-space: normal; }
     }
@@ -69,7 +94,7 @@
       body { background: #fff; color: #000; font-size: 10pt; }
       .wrap { width: 100%; }
       .hero { background: #fff; color: #000; border: 0; }
-      .intro { padding-block: .35rem .65rem; }
+      .intro { display: block; padding-block: .35rem .65rem; }
       h1 { font-size: 30pt; }
       .role, .summary, .availability { color: #000; }
       .role { margin-top: .3rem; font-size: 15pt; }
@@ -78,7 +103,7 @@
       .job { padding-block: .4rem; break-inside: avoid; }
       .job-title { display: block; }
       .aside-block { break-inside: avoid; }
-      .actions, .footer { display: none; }
+      .portrait, .actions, .footer { display: none; }
       h2 { font-size: 14pt; }
       h3 { font-size: 11pt; }
     }
@@ -87,13 +112,18 @@
 <body>
   <header class="hero">
     <div class="wrap intro">
-      <h1>CJ Connoy</h1>
-      <p class="role">Project &amp; Program Management</p>
-      <p class="summary">I lead projects that involve multiple teams, outside vendors, and tight deadlines. I build the plan, make ownership clear, and flag risks early so teams can deliver.</p>
-      <p class="availability">Open to contract and full-time roles across industries. Los Angeles area or remote.</p>
-      <div class="actions">
-        <a class="primary" href="mailto:cj@playonedaygames.com?subject=Work%20introduction">Email CJ</a>
-        <a href="https://www.linkedin.com/in/cjconnoy/">LinkedIn</a>
+      <div class="identity">
+        <h1>CJ Connoy</h1>
+        <p class="role">Project &amp; Program Management</p>
+      </div>
+      <img class="portrait" src="/studio/assets/cj-headshot.jpg" alt="CJ Connoy" width="700" height="875">
+      <div class="details">
+        <p class="summary">I help teams get complex projects done. I’m happy to own the plan or pitch in where the team needs me, whether that’s building a schedule, coordinating with vendors, or helping a teammate get unstuck.</p>
+        <p class="availability">Open to contract and full-time roles across industries. Los Angeles area or remote.</p>
+        <div class="actions">
+          <a class="primary" href="mailto:cj@playonedaygames.com?subject=Work%20introduction">Email CJ</a>
+          <a href="https://www.linkedin.com/in/cjconnoy/">LinkedIn</a>
+        </div>
       </div>
     </div>
   </header>
