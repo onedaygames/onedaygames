@@ -59,11 +59,16 @@
     .summary { margin-top: 1.1rem; max-width: 62ch; color: var(--muted); font-size: clamp(1rem, 1.6vw, 1.125rem); }
     .coaching { margin-top: .65rem; color: var(--muted); font-size: .9rem; }
     .availability { margin-top: .8rem; font-size: .9rem; font-weight: 600; }
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: .5rem .75rem;
+      margin-top: 1.25rem;
+    }
     .contact {
       display: inline-flex;
       align-items: center;
       min-height: 44px;
-      margin-top: 1.25rem;
       padding: .5rem 1rem;
       border-radius: .35rem;
       background: var(--accent);
@@ -115,7 +120,8 @@
       .job-title { display: block; }
       .aside-block { break-inside: avoid; }
       .portrait, .footer { display: none; }
-      .contact { min-height: 0; margin-top: .35rem; padding: 0; background: none; color: #000; }
+      .contact-links { margin-top: .35rem; }
+      .contact { min-height: 0; padding: 0; background: none; color: #000; }
       h2 { font-size: 14pt; }
       h3 { font-size: 11pt; }
     }
@@ -133,7 +139,10 @@
         <p class="summary">I help teams get projects done, from a small launch to a program with dozens of people. I can run the project or pitch in where the team needs me. I also build websites and easy-to-use apps for small businesses and community projects.</p>
         <p class="coaching">I also coach youth sports across flag football, soccer, baseball, and basketball.</p>
         <p class="availability">I’m looking for work outside games and open to a two-day project, a six-month contract, or a full-time role. Los Angeles area or remote.</p>
-        <a class="contact" href="mailto:cjconnoy@gmail.com">cjconnoy@gmail.com</a>
+        <div class="contact-links">
+          <a class="contact" href="mailto:cjconnoy@gmail.com">cjconnoy@gmail.com</a>
+          <a class="contact" href="tel:+17609759512">760-975-9512</a>
+        </div>
       </div>
     </div>
   </header>
